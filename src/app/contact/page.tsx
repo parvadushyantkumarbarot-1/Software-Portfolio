@@ -71,8 +71,9 @@ export default function ContactPage() {
                   <MapPin className="h-4 w-4 text-accent-secondary" aria-hidden="true" />
                   Location
                 </span>
-                <span className="truncate text-sm text-muted-foreground">
-                  {site.location}
+                <span className="min-w-0 text-right text-sm text-muted-foreground">
+                  {site.location}<br />
+                  {site.relocation}
                 </span>
               </li>
             </ul>

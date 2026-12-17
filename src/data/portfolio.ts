@@ -96,13 +96,13 @@ export interface EducationEntry {
 export const site = {
   name: "Parva Barot",
   initials: "PB",
-  title:
-    "Software Engineer — Backend Systems, Cloud Infrastructure, Distributed Architecture & AI Infrastructure",
+  title: "Software Engineer — Backend & AI Platforms",
   shortTitle: "Software Engineer",
   positioning:
-    "I build scalable backend systems, cloud-native platforms, and production AI infrastructure for real-world workloads.",
+    "I build Python and Java backend services, distributed systems on AWS, and AI platforms for enterprise document search and processing.",
   location: "Tempe, Arizona",
-  experienceYears: "4+",
+  relocation: "Open to relocation",
+  experienceYears: "4.5+",
   email: "parvadushyantkumarbarot@gmail.com",
   githubUser: "parvadushyantkumarbarot-1",
   githubUrl: "https://github.com/parvadushyantkumarbarot-1",
@@ -114,7 +114,7 @@ export const site = {
 export const heroMetrics: VerifiedMetric[] = [
   {
     label: "Years of Engineering Experience",
-    value: "4+",
+    value: site.experienceYears,
     context: "Professional experience",
   },
   {
@@ -128,7 +128,7 @@ export const heroMetrics: VerifiedMetric[] = [
     context: "Professional experience",
   },
   {
-    label: "Faster Deployment Workflow",
+    label: "Reduction in Average Deployment Time",
     value: "40%",
     context: "Professional experience",
   },
@@ -238,21 +238,22 @@ export const experience: ExperienceEntry[] = [
     roleLabel: "Software Engineer — Enterprise Backend and AI Platforms",
     period: "November 2024 – Present",
     summary:
-      "Design and build backend systems and AI infrastructure for enterprise platforms — high-throughput REST APIs, event-driven processing, and retrieval-augmented workflows deployed through automated CI/CD pipelines.",
+      "Build backend services for enterprise document search and processing, including REST APIs, asynchronous workloads on Amazon EKS, and retrieval-augmented workflows for compliance reviewers.",
     impact: [
-      "Designed scalable backend systems and REST APIs in Python and Java for enterprise platforms supporting 500K+ daily requests.",
-      "Built high-throughput FastAPI services and reduced p95 response latency by 28% through profiling, caching, and query optimization.",
-      "Built distributed processing infrastructure handling more than 1M asynchronous events per day.",
-      "Automated testing, deployment, monitoring, telemetry, and logging through CI/CD pipelines, cutting deployment time by 40%.",
-      "Integrated LLM, RAG, retrieval, caching, and vector-search capabilities into five enterprise workflows.",
-      "Built retrieval systems supporting 75K+ indexed documents with a 30% reduction in p95 retrieval latency.",
+      "Developed Python/FastAPI and Java/Spring Boot REST APIs for search, metadata, submissions, and workflow status, supporting 500K+ daily requests.",
+      "Built containerized processing services on Amazon EKS for 1M+ daily events, using retries and idempotency to handle transient failures and duplicate delivery.",
+      "Reduced p95 API latency by 28% under high concurrency through indexing and caching. Used OpenTelemetry traces, CloudWatch logs, and Prometheus/Grafana metrics to investigate bottlenecks.",
+      "Integrated LLMs and RAG into five enterprise workflows for compliance clause extraction and summarization, connecting retrieval with Java workflow components.",
+      "Supported 75K+ indexed documents in Amazon S3 and reduced p95 retrieval latency by 30% with vector search and Redis caching.",
+      "Secured workflow and approval APIs with OAuth 2.0, JWT validation, RBAC, S3 presigned URLs, and audit logging.",
+      "Reduced average deployment time by 40% with automated tests and Helm deployments to Amazon EKS, along with Amazon SQS notifications for QA deployments and staged rollouts.",
     ],
     metrics: [
       { label: "Daily requests supported", value: "500K+", context: "Enterprise platform traffic" },
-      { label: "p95 API latency reduction", value: "28%", context: "FastAPI service optimization" },
+      { label: "p95 API latency reduction", value: "28%", context: "Indexing and caching under high concurrency" },
       { label: "Async events processed per day", value: "1M+", context: "Distributed processing infrastructure" },
-      { label: "Deployment time reduction", value: "40%", context: "CI/CD automation" },
-      { label: "Enterprise workflows with LLM/RAG integration", value: "5", context: "Retrieval and vector-search capabilities" },
+      { label: "Average deployment time reduction", value: "40%", context: "Automated tests and Helm deployments" },
+      { label: "Enterprise workflows with LLM/RAG integration", value: "5", context: "Compliance clause extraction and summarization" },
       { label: "Indexed documents (retrieval)", value: "75K+", context: "Retrieval system" },
       { label: "p95 retrieval latency reduction", value: "30%", context: "Retrieval system tuning" },
     ],
@@ -260,14 +261,17 @@ export const experience: ExperienceEntry[] = [
       "Python",
       "Java",
       "FastAPI",
-      "Kafka",
+      "Spring Boot",
       "Redis",
-      "PostgreSQL",
-      "LangChain",
-      "OpenAI API",
+      "Vector Search",
+      "AWS S3",
+      "AWS SQS",
       "Docker",
-      "Kubernetes",
-      "GitHub Actions",
+      "AWS EKS",
+      "Helm",
+      "OAuth 2.0",
+      "OpenTelemetry",
+      "AWS CloudWatch",
       "Prometheus",
       "Grafana",
     ],
@@ -279,15 +283,16 @@ export const experience: ExperienceEntry[] = [
     summary:
       "Built cloud-native backend services, ingestion pipelines, and search infrastructure — connecting serverless processing, real-time frontend workflows, and containerized deployment for production applications.",
     impact: [
-      "Developed backend systems, REST APIs, and microservices in Python and Java, improving p95 response time by 30%.",
+      "Developed Python and Java REST APIs and microservices on Amazon EC2 and RDS, reducing p95 response time by 30%.",
       "Built FastAPI and AWS Lambda ingestion pipelines processing up to 10K documents per day.",
-      "Developed search and retrieval capabilities across 500K+ indexed documents, improving search latency by 25%.",
-      "Integrated frontend and backend services for real-time workflows, reducing workflow completion time by 25%.",
-      "Reduced Docker image size by 35% and improved production incident investigation time by 20%.",
+      "Built search and data-access services for 500K+ indexed documents with vector databases and Redis, reducing average search latency by 25%.",
+      "Integrated frontend and backend services for real-time workflows and document processing, reducing average workflow completion time by 25%.",
+      "Reduced container image size by 35% with multi-stage Docker builds that separated build dependencies from the runtime image.",
+      "Worked across teams to deploy secure cloud applications with authentication, centralized logging, and monitoring, reducing production incident investigation time by 20%.",
     ],
     metrics: [
       { label: "p95 response time improvement", value: "30%", context: "Backend microservices" },
-      { label: "Documents ingested per day", value: "10K", context: "FastAPI + AWS Lambda pipeline" },
+      { label: "Documents ingested per day", value: "Up to 10K", context: "FastAPI + AWS Lambda pipeline" },
       { label: "Indexed documents (search)", value: "500K+", context: "Search and retrieval system" },
       { label: "Search latency improvement", value: "25%", context: "Search system tuning" },
       { label: "Workflow completion time reduction", value: "25%", context: "Real-time frontend/backend integration" },
@@ -298,14 +303,12 @@ export const experience: ExperienceEntry[] = [
       "Python",
       "Java",
       "FastAPI",
+      "AWS EC2",
+      "AWS RDS",
       "AWS Lambda",
-      "AWS S3",
-      "AWS SQS",
       "Docker",
-      "PostgreSQL",
-      "MySQL",
       "Redis",
-      "GitHub Actions",
+      "Vector Databases",
     ],
   },
 ];
@@ -352,6 +355,8 @@ export const skillGroups: SkillGroup[] = [
       "Event-Driven Architecture",
       "Asynchronous Processing",
       "Distributed Systems",
+      "Temporal",
+      "Workflow Orchestration",
       "Caching",
       "Worker-based processing",
       "Idempotency",
@@ -366,6 +371,8 @@ export const skillGroups: SkillGroup[] = [
       "AWS Lambda",
       "AWS EKS",
       "AWS SQS",
+      "AWS RDS",
+      "AWS CloudWatch",
       "Docker",
       "Kubernetes",
       "Terraform",
@@ -390,6 +397,8 @@ export const skillGroups: SkillGroup[] = [
     name: "AI Engineering",
     skills: [
       "LLMs",
+      "LLM Integration",
+      "LLM Tool Calling",
       "Retrieval-Augmented Generation",
       "LangChain",
       "LangGraph",
@@ -397,6 +406,7 @@ export const skillGroups: SkillGroup[] = [
       "AI Agents",
       "Embeddings",
       "Semantic Search",
+      "Vector Search",
       "Vector Databases",
       "MLflow",
       "Pandas",
@@ -404,7 +414,16 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     name: "Security and Reliability",
-    skills: ["JWT", "RBAC", "Authentication", "API Validation", "Rate Limiting"],
+    skills: [
+      "OAuth 2.0",
+      "JWT",
+      "RBAC",
+      "Tenant Isolation",
+      "Audit Logging",
+      "Authentication",
+      "API Validation",
+      "Rate Limiting",
+    ],
   },
   {
     name: "Testing and Observability",
@@ -412,9 +431,12 @@ export const skillGroups: SkillGroup[] = [
       "Unit Testing",
       "Integration Testing",
       "Test Automation",
+      "Load Testing",
+      "Failure Testing",
       "Structured Logging",
       "Monitoring",
       "Distributed Tracing",
+      "OpenTelemetry",
       "Prometheus",
       "Grafana",
       "Performance Tuning",
@@ -485,6 +507,109 @@ export const engineeringPrinciples: { title: string; description: string }[] = [
 // ---------------------------------------------------------------------------
 
 export const projects: Project[] = [
+  {
+    slug: "ai-incident-investigation-recovery-platform",
+    title: "AI Incident Investigation & Recovery Platform",
+    shortDescription:
+      "Incident diagnosis from logs, metrics, and traces, with a human approval step for recovery actions.",
+    longDescription:
+      "A FastAPI platform that uses LLM tool calling to correlate telemetry, generate diagnoses with supporting evidence, and recommend recovery actions. Temporal coordinates recovery workflows, and a TypeScript dashboard gives reviewers an approval interface.",
+    status: "In Development",
+    categories: ["AI Infrastructure", "Backend", "Distributed Systems"],
+    stack: [
+      "Python", "FastAPI", "TypeScript", "Temporal", "PostgreSQL", "Redis",
+      "Docker", "Kubernetes",
+    ],
+    problem:
+      "Investigating an incident means piecing together signals from multiple telemetry sources. Operators need to see the evidence behind a diagnosis and control which recovery actions run.",
+    goals: [
+      "Correlate logs, metrics, and traces during incident investigation.",
+      "Attach supporting evidence to diagnoses and recovery recommendations.",
+      "Require reviewer approval and make recovery actions safe to retry.",
+    ],
+    architectureSummary:
+      "FastAPI coordinates LLM tool calls over logs, metrics, and traces. The investigation produces a diagnosis with evidence and a recovery recommendation. Reviewers use the TypeScript dashboard to approve recovery, and Temporal orchestrates idempotent recovery actions with audit logging.",
+    architectureFlow: [
+      { id: "investigation", label: "Investigation API", description: "FastAPI coordinates an incident investigation." },
+      { id: "telemetry", label: "Telemetry Correlation", description: "LLM tool calls correlate logs, metrics, and traces." },
+      { id: "diagnosis", label: "Evidence & Diagnosis", description: "The investigation returns a diagnosis with supporting evidence and a recovery recommendation." },
+      { id: "approval", label: "Recovery Approval", description: "Reviewers use a TypeScript dashboard to approve recovery actions." },
+      { id: "recovery", label: "Temporal Recovery", description: "Temporal orchestrates idempotent recovery actions with audit logging." },
+    ],
+    capabilities: [
+      "LLM tool calling", "Telemetry correlation", "Evidence-backed diagnoses",
+      "Recovery recommendations", "Approval dashboard", "Temporal workflows",
+    ],
+    engineeringDecisions: [
+      {
+        decision: "Show the telemetry evidence behind each diagnosis.",
+        rationale: "A reviewer can check the signals supporting a recommendation before approving recovery.",
+      },
+      {
+        decision: "Orchestrate idempotent recovery actions with Temporal.",
+        rationale: "A retry can continue recovery without repeating a completed side effect.",
+      },
+    ],
+    reliabilityConsiderations: ["Recovery actions are idempotent to handle retries safely."],
+    securityConsiderations: ["Role-based access controls approval, and audit logs record recovery activity."],
+    testingStrategy: ["Evaluate diagnosis accuracy, latency, and recovery behavior under injected failures."],
+    observabilityStrategy: ["Correlate logs, metrics, and traces for diagnosis, and track latency during failure tests."],
+    limitations: ["The case study covers diagnosis and recovery behavior under injected failures."],
+    roadmap: ["Document the injected-failure scenarios and the criteria used to evaluate recovery."],
+    featured: true,
+  },
+  {
+    slug: "multi-tenant-llm-gateway-usage-metering-platform",
+    title: "Multi-Tenant LLM Gateway & Usage Metering Platform",
+    shortDescription:
+      "Spring Boot gateway with tenant isolation, distributed rate limits, streaming responses, and idempotent usage metering.",
+    longDescription:
+      "A multi-tenant LLM API gateway built with Java, Spring Boot, PostgreSQL, and Redis. It authenticates callers with JWT, enforces tenant limits, streams responses through provider adapters, and tracks usage and estimated costs.",
+    status: "In Development",
+    categories: ["AI Infrastructure", "Backend", "Distributed Systems"],
+    stack: ["Java", "Spring Boot", "PostgreSQL", "Redis", "Prometheus", "Grafana"],
+    problem:
+      "A shared LLM gateway needs to protect tenants from each other's traffic, handle provider failures, and track usage accurately when requests are retried.",
+    goals: [
+      "Authenticate and isolate tenants while enforcing quotas and distributed rate limits.",
+      "Stream provider responses through a common gateway API.",
+      "Record usage idempotently and monitor estimated costs and performance.",
+    ],
+    architectureSummary:
+      "The Spring Boot gateway validates JWTs and applies tenant quotas and distributed rate limits. Provider adapters handle upstream requests with timeouts and retries, and the gateway streams responses back to callers. Usage metering is idempotent, with Prometheus and Grafana tracking p95 latency, errors, and estimated costs.",
+    architectureFlow: [
+      { id: "auth", label: "JWT Authentication", description: "The gateway authenticates the caller and scopes the request to a tenant." },
+      { id: "limits", label: "Tenant Limits", description: "Quotas and distributed rate limits govern request admission." },
+      { id: "provider", label: "Provider Adapters", description: "Adapters send requests upstream with timeout and retry handling." },
+      { id: "stream", label: "Streaming Response", description: "The gateway streams the provider response to the caller." },
+      { id: "meter", label: "Usage Metering", description: "Idempotent usage records support estimated-cost monitoring." },
+    ],
+    capabilities: [
+      "JWT authentication", "Tenant isolation", "Distributed rate limiting",
+      "Tenant quotas", "Provider adapters", "Streaming responses", "Idempotent usage metering",
+    ],
+    engineeringDecisions: [
+      {
+        decision: "Route upstream calls through provider adapters.",
+        rationale: "The gateway can share authentication, quota, and metering logic across providers.",
+      },
+      {
+        decision: "Make usage metering idempotent.",
+        rationale: "Retried metering operations can record the same usage without counting it twice.",
+      },
+    ],
+    reliabilityConsiderations: [
+      "Apply provider timeouts and retries to handle upstream failures.",
+      "Use distributed limits so request admission accounts for traffic across gateway instances.",
+    ],
+    securityConsiderations: ["JWT authentication and tenant isolation scope access to the authenticated tenant."],
+    testingStrategy: ["Run load and failure tests while monitoring p95 latency, errors, and estimated costs."],
+    observabilityStrategy: ["Monitor p95 latency, errors, and estimated costs in Prometheus and Grafana."],
+    limitations: ["Cost figures are estimates derived from usage."],
+    roadmap: ["Document the load and failure scenarios used to evaluate gateway behavior."],
+    featured: true,
+  },
+
   // 1. RAG Platform ----------------------------------------------------------
   {
     slug: "rag-platform",

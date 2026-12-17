@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { experience, education } from "@/data/portfolio";
+import { site, experience, education } from "@/data/portfolio";
 import { ExperienceCard } from "@/components/experience/experience-card";
 import { GraduationCap } from "lucide-react";
 
@@ -17,7 +17,7 @@ export default function ExperiencePage() {
         Professional experience
       </p>
       <h1 className="mt-2 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-        4+ years building backend and AI infrastructure
+        {site.experienceYears} years building backend and AI platforms
       </h1>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
         Roles are presented by engineering domain rather than employer name.

@@ -12,7 +12,7 @@ export function Hero() {
     <section className="border-b border-border">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
-          <div className="flex flex-col justify-center">
+          <div className="flex min-w-0 flex-col justify-center">
             <span className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs text-muted-foreground">
               {site.experienceYears} years of engineering experience
             </span>
@@ -80,15 +80,15 @@ export function Hero() {
               </span>
               <a
                 href={`mailto:${site.email}`}
-                className="inline-flex items-center gap-1.5 hover:text-foreground"
+                className="inline-flex min-w-0 items-center gap-1.5 hover:text-foreground"
               >
-                <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                {site.email}
+                <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span className="truncate" title={site.email}>{site.email}</span>
               </a>
             </div>
           </div>
 
-          <div className="flex items-center">
+          <div className="flex min-w-0 items-center">
             <ArchitecturePanel nodes={systemArchitecture} className="w-full" />
           </div>
         </div>

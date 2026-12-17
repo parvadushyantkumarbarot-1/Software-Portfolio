@@ -14,7 +14,7 @@ export function FeaturedProjects() {
           <SectionHeading
             eyebrow="Selected work"
             title="Featured projects"
-            description="The four projects with the deepest architecture and engineering-decision writeups."
+            description="Case studies covering architecture, tradeoffs, and reliability."
           />
           <Link
             href="/projects"

@@ -9,7 +9,7 @@ Live target: https://parva-software-portfolio.vercel.app
 
 ## Stack
 
-- **Next.js 16** (App Router, TypeScript, server components by default)
+- **Next.js 15** (App Router, TypeScript, server components by default)
 - **Tailwind CSS v4** (design tokens as CSS variables, `@theme inline`)
 - **next-themes** for light/dark mode (dark by default)
 - **Framer Motion** for the restrained architecture-flow animation
@@ -103,7 +103,7 @@ npm run test:e2e
 Builds the app, starts it, and drives real Chromium through the golden
 path: home renders with no console errors and no `<img>` anywhere, nav to
 the project archive, filtering, a case-study page (asserting no
-fabricated "Live" badge), the résumé page's honest empty state, the
+fabricated "Live" badge), résumé preview and download, the
 mobile nav drawer, and the theme toggle.
 
 ## Deployment

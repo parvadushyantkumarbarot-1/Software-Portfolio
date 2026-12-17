@@ -30,10 +30,11 @@ describe("portfolio data integrity", () => {
     expect(getProjectBySlug("does-not-exist")).toBeUndefined();
   });
 
-  it("marks exactly the four highest-priority projects as featured", () => {
+  it("features the résumé projects first and keeps the existing featured projects", () => {
     const featured = getFeaturedProjects();
-    expect(featured).toHaveLength(4);
     expect(featured.map((project) => project.slug)).toEqual([
+      "ai-incident-investigation-recovery-platform",
+      "multi-tenant-llm-gateway-usage-metering-platform",
       "rag-platform",
       "multi-agent-workflow-automation",
       "llm-evaluation-monitoring-platform",

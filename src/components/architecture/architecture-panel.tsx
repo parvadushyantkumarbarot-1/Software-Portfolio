@@ -23,7 +23,7 @@ export function ArchitecturePanel({
   return (
     <div
       className={cn(
-        "rounded-lg border border-border bg-surface p-5 sm:p-6",
+        "@container/architecture rounded-lg border border-border bg-surface p-5 sm:p-6",
         className
       )}
     >
@@ -41,7 +41,7 @@ export function ArchitecturePanel({
       </div>
 
       <ol
-        className="flex flex-col gap-0 md:flex-row md:items-stretch md:gap-0"
+        className="flex flex-col @xl/architecture:flex-row @xl/architecture:items-stretch"
         aria-label="System architecture flow"
       >
         {nodes.map((node, index) => {
@@ -50,7 +50,7 @@ export function ArchitecturePanel({
           return (
             <li
               key={node.id}
-              className="flex flex-1 flex-col md:flex-row md:items-center"
+              className="flex min-w-0 flex-1 flex-col @xl/architecture:flex-row @xl/architecture:items-center"
             >
               <button
                 type="button"
@@ -59,7 +59,7 @@ export function ArchitecturePanel({
                 aria-describedby={`arch-detail-${label.replace(/\s+/g, "-")}`}
                 aria-pressed={isActive}
                 className={cn(
-                  "w-full rounded-md border px-3 py-2.5 text-left text-xs font-medium transition-colors duration-200 md:text-[13px]",
+                  "w-full min-w-0 rounded-md border px-3 py-2.5 text-left text-xs font-medium [overflow-wrap:anywhere] transition-colors duration-200 md:text-[13px]",
                   isActive
                     ? "border-accent bg-accent-soft text-foreground"
                     : "border-border bg-surface-raised text-muted-foreground hover:text-foreground"
@@ -71,12 +71,12 @@ export function ArchitecturePanel({
               {!isLast && (
                 <div
                   aria-hidden="true"
-                  className="relative my-2 h-4 w-px shrink-0 self-center bg-border md:my-0 md:h-px md:w-6"
+                  className="relative my-2 h-4 w-px shrink-0 self-center bg-border @xl/architecture:my-0 @xl/architecture:h-px @xl/architecture:w-4"
                 >
                   {!reduceMotion && (
                     <>
                       <motion.span
-                        className="absolute left-1/2 hidden h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-accent-secondary md:block"
+                        className="absolute left-1/2 hidden h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-accent-secondary @xl/architecture:block"
                         style={{ top: 0 }}
                         animate={{ left: ["0%", "100%"] }}
                         transition={{
@@ -87,7 +87,7 @@ export function ArchitecturePanel({
                         }}
                       />
                       <motion.span
-                        className="absolute top-0 block h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-accent-secondary md:hidden"
+                        className="absolute top-0 block h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-accent-secondary @xl/architecture:hidden"
                         style={{ left: "50%" }}
                         animate={{ top: ["0%", "100%"] }}
                         transition={{

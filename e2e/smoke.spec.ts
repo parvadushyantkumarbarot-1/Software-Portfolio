@@ -48,6 +48,41 @@ test.describe("smoke", () => {
     await expect(page.getByText(/^live$/i)).toHaveCount(0);
   });
 
+  test("the résumé projects are featured and open their case studies", async ({ page }) => {
+    for (const title of [
+      "AI Incident Investigation & Recovery Platform",
+      "Multi-Tenant LLM Gateway & Usage Metering Platform",
+    ]) {
+      await page.goto("/");
+      const card = page.getByRole("article").filter({
+        has: page.getByRole("heading", { name: title, exact: true }),
+      });
+      await card.getByRole("link", { name: "View Case Study" }).click();
+      await expect(page.getByRole("heading", { level: 1, name: title })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Architecture overview" })).toBeVisible();
+    }
+  });
+
+  test("updated pages fit the supported viewport widths", async ({ page }) => {
+    for (const route of [
+      "/", "/experience", "/skills", "/contact", "/resume", "/projects", "/systems",
+      "/projects/ai-incident-investigation-recovery-platform",
+      "/projects/multi-tenant-llm-gateway-usage-metering-platform",
+    ]) {
+      const response = await page.goto(route);
+      expect(response?.ok(), route).toBe(true);
+      await page.evaluate(() => document.fonts.ready);
+
+      for (const width of [1440, 1024, 768, 430, 390]) {
+        await page.setViewportSize({ width, height: 900 });
+        await expect.poll(
+          () => page.evaluate(() => document.documentElement.scrollWidth),
+          { message: `${route} at ${width}px` }
+        ).toBeLessThanOrEqual(width);
+      }
+    }
+  });
+
   test("resume page offers a working preview and download", async ({
     page,
     request,

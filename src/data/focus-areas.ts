@@ -8,37 +8,37 @@ export const focusAreas: FocusArea[] = [
   {
     title: "Backend Systems",
     description:
-      "REST and gRPC services in Python and Java, designed around clear API contracts and predictable failure modes.",
+      "Python/FastAPI and Java/Spring Boot services for document search, metadata, submissions, and workflow status.",
     icon: "server",
   },
   {
     title: "Distributed Architecture",
     description:
-      "Event-driven services connected through Kafka and message queues instead of brittle synchronous call chains.",
+      "Event-driven services and durable workflows, with retries and idempotency for transient failures and duplicate delivery.",
     icon: "network",
   },
   {
     title: "Cloud-Native Infrastructure",
     description:
-      "Containerized deployments on Kubernetes and AWS, provisioned with Terraform and shipped through CI/CD.",
+      "Docker and Amazon EKS deployments with Helm, automated testing, and staged rollouts.",
     icon: "cloud",
   },
   {
     title: "Event-Driven Processing",
     description:
-      "Asynchronous worker pools that process millions of events a day with retries, idempotency, and dead-letter handling.",
+      "Asynchronous processing for ingestion, document jobs, and stage notifications, supporting 1M+ daily events in production.",
     icon: "workflow",
   },
   {
     title: "Platform Engineering",
     description:
-      "Observability, testing, and deployment automation that make a system operable, not just functional.",
+      "Service monitoring and incident investigation using OpenTelemetry traces, CloudWatch logs, and Prometheus/Grafana metrics.",
     icon: "layers",
   },
   {
     title: "Production AI Infrastructure",
     description:
-      "Retrieval-augmented generation, vector search, and LLM evaluation built for reliability, not demos.",
+      "LLM integration, retrieval-augmented generation, and vector search for enterprise document workflows, plus tool calling for incident investigation.",
     icon: "brain",
   },
 ];
